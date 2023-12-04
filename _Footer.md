@@ -1,12 +1,11 @@
 # Tere! Meie veebileheprojekt on Trips-Traps-Trull mäng.
-Avades meie kodulehe saate alustada kohe mängu mängimisega klikates ruudustikule, Esimene mängija kes asetab oma sümboli laule on alati mängija "X", kui üks mängijatest saab endale võiduseisu lõppeb mäng ning lehele ilmub sõnum, mis kuulutab välja võitja, uue mängu alustamiseks on tarvis vaid lehekülg refreshida. 
+Kui avate meie kodulehe, saate kohe alustada mänguga, klõpsates ruudustikul. Esimene mängija, kes asetab oma sümboli lauale, on alati mängija "X". Kui üks mängijatest saavutab võidu, lõpeb mäng ning lehele ilmub sõnum, mis kuulutab võitja välja. Uue mängu alustamiseks piisab lehekülje värskendamisest (refresh).
 
-Peamisel mängulehel on ka võimalik pääseda klikiga järgmisele kahele vahelehele.
 
-## "Uuri reeglite ning strateegia kohta" Link
+## "Uuri reeglite ning strateegia kohta" vaheleht
 
-Viib teid reeglite ja strateegiate vahelehele, kus saate tutvuda lähemalt mängureeglitega, tagasi pealehele ehk mängulehele on võimalik navigeerida klikates "Tagasi mängulehele" lingile.
+See viib teid reeglite ja strateegiate lehele, kus saate lähemalt tutvuda mängureeglitega. Pealehele ehk mängulehele naasmiseks klõpsake lingil "Tagasi mängulehele".
 
-### "Vaata mängu ajalugu" Link
+### "Vaata mängu ajalugu" vaheleht
 
-Viib teid vahelehele kus on kirjeldatud lühidalt mängu ajalugu, tagasi pealehele navigeerida on võimalik vajutades Trips-Traps-Trulli mängulaua kujundile.
+See leht annab lühikese ülevaate mängu ajaloost. Pealehele naasmiseks klõpsake Trips-Traps-Trulli mängulaua kujundil.
