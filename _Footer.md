@@ -9,3 +9,7 @@ See viib teid reeglite ja strateegiate lehele, kus saate lähemalt tutvuda mäng
 ### "Vaata mängu ajalugu" vaheleht
 
 See leht annab lühikese ülevaate mängu ajaloost. Pealehele naasmiseks klõpsake Trips-Traps-Trulli mängulaua kujundil.
+
+## Tiimi liikmed: Leonhard Schecher, Juhan Johannes Raudsik, Henri Einroos.
+
+## Tiimisisene tööjaotus: Üldiselt võrdne.
